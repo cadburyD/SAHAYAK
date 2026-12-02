@@ -1,0 +1,101 @@
+abbreviation,context,correct_expansion,needs_manual_review
+OD,Take one tablet OD as prescribed for the documented condition.,once daily,True
+OD,The instruction says OD after breakfast.,once daily,True
+OD,Apply the prescribed drops to the OD eye.,right eye,True
+OD,OD is specified in the ophthalmic section of the note.,right eye,True
+OD,"One capsule OD, as recorded in the medication chart.",once daily,True
+OD,The eye examination note refers to the OD pupil.,right eye,True
+OD,The prescription records OD in the daily frequency column.,once daily,True
+OD,The ophthalmologist documented treatment for the OD eye.,right eye,True
+OD,The medication chart specifies one dose OD.,once daily,True
+OD,The right-eye examination is recorded under OD.,right eye,True
+OD,The instruction specifies OD every morning.,once daily,True
+OD,The eye-drop label identifies OD as the target eye.,right eye,True
+OD,The frequency field contains OD for this medicine.,once daily,True
+OD,The clinical note compares visual acuity in OD and OS.,right eye,True
+OD,The chart records one administration OD per day.,once daily,True
+BD,"Take one tablet BD, morning and evening.",twice daily,True
+BD,The medication frequency is recorded as BD.,twice daily,True
+BD,Administer the documented medicine BD.,twice daily,True
+BD,"The chart specifies two administrations per day, BD.",twice daily,True
+BD,One capsule BD is recorded in the prescription.,twice daily,True
+BD,The discharge note lists BD under frequency.,twice daily,True
+BD,The instruction specifies morning and evening doses BD.,twice daily,True
+BD,The medication record uses BD for frequency.,twice daily,True
+BD,The prescribed schedule records BD administration.,twice daily,True
+BD,The note specifies two daily doses using BD.,twice daily,True
+BD,The prescription frequency column contains BD.,twice daily,True
+BD,The chart records a BD schedule.,twice daily,True
+TDS,The chart records TDS under medication frequency.,three times daily,True
+TDS,"The instruction specifies three administrations daily, TDS.",three times daily,True
+TDS,One tablet TDS is recorded in the prescription.,three times daily,True
+TDS,The discharge note lists the medicine as TDS.,three times daily,True
+TDS,The frequency field contains TDS.,three times daily,True
+TDS,The medication schedule specifies TDS administration.,three times daily,True
+TDS,The prescription records three daily doses using TDS.,three times daily,True
+TDS,The note identifies TDS as the dosing frequency.,three times daily,True
+TDS,The medication chart specifies TDS.,three times daily,True
+TDS,The recorded instruction says administer TDS.,three times daily,True
+TDS,The medicine is listed with TDS frequency.,three times daily,True
+TDS,The discharge record contains a TDS instruction.,three times daily,True
+QID,The medication chart records QID frequency.,four times daily,True
+QID,"The instruction specifies four administrations daily, QID.",four times daily,True
+QID,The prescription lists one tablet QID.,four times daily,True
+QID,The discharge note records QID under frequency.,four times daily,True
+QID,The medication schedule specifies QID administration.,four times daily,True
+QID,The frequency column contains QID.,four times daily,True
+QID,The note records four daily doses using QID.,four times daily,True
+QID,The prescribed frequency is documented as QID.,four times daily,True
+QID,The medicine is listed with QID frequency.,four times daily,True
+QID,The chart specifies QID for the recorded medicine.,four times daily,True
+QID,The instruction says administer QID.,four times daily,True
+QID,The prescription contains a QID frequency entry.,four times daily,True
+HS,The instruction records administration HS at bedtime.,at bedtime,True
+HS,The prescription specifies the HS dose before sleep.,at bedtime,True
+HS,The medication chart lists HS under timing.,at bedtime,True
+HS,The discharge note specifies administration HS.,at bedtime,True
+HS,"The medicine is recorded for use at bedtime, HS.",at bedtime,True
+HS,The frequency field contains HS.,at bedtime,True
+HS,The note specifies the medicine should be taken HS.,at bedtime,True
+HS,The chart records an HS administration.,at bedtime,True
+HS,The prescription lists HS as the timing instruction.,at bedtime,True
+HS,The medication schedule specifies HS.,at bedtime,True
+HS,The instruction records one dose HS.,at bedtime,True
+HS,The discharge record contains an HS entry.,at bedtime,True
+SOS,The prescription records SOS for use when required.,if required,True
+SOS,The medicine is listed SOS in the instruction column.,if required,True
+SOS,The chart specifies SOS administration when necessary.,if required,True
+SOS,The discharge note records an SOS instruction.,if required,True
+SOS,The medication entry contains SOS.,if required,True
+SOS,The prescription specifies use SOS when symptoms occur.,if required,True
+SOS,The recorded frequency is SOS.,if required,True
+SOS,The note lists the medicine for SOS use.,if required,True
+SOS,The chart contains an SOS instruction.,if required,True
+SOS,The medication schedule records SOS.,if required,True
+SOS,The instruction specifies administration SOS when needed.,if required,True
+SOS,The prescription contains an SOS frequency entry.,if required,True
+PRN,The medication instruction records PRN use.,as needed,True
+PRN,The chart specifies PRN under frequency.,as needed,True
+PRN,The discharge note lists the medicine as PRN.,as needed,True
+PRN,The prescription records PRN administration.,as needed,True
+PRN,The medicine is documented for PRN use.,as needed,True
+PRN,The frequency field contains PRN.,as needed,True
+PRN,The instruction says administer PRN.,as needed,True
+PRN,The medication record contains a PRN entry.,as needed,True
+PRN,The note specifies PRN use when required.,as needed,True
+PRN,The prescription lists PRN as the frequency.,as needed,True
+PRN,The chart records a PRN instruction.,as needed,True
+PRN,The medicine is listed with PRN frequency.,as needed,True
+1-0-1,The prescription records 1-0-1 in the dosing schedule.,morning and night,True
+1-0-1,"The chart specifies 1 tablet morning, none afternoon, 1 at night.",morning and night,True
+1-0-1,The discharge note contains a 1-0-1 schedule.,morning and night,True
+1-0-1,The medication entry records 1-0-1.,morning and night,True
+1-0-1,The instruction specifies one dose in the morning and one at night.,morning and night,True
+1-0-1,The prescription uses 1-0-1 in its dosage schedule.,morning and night,True
+1-0-1,"The chart records one morning dose, zero afternoon doses, and one night dose.",morning and night,True
+1-0-1,The note lists the medicine as 1-0-1.,morning and night,True
+1-0-1,The dosing schedule contains 1-0-1.,morning and night,True
+1-0-1,The discharge instruction records 1-0-1.,morning and night,True
+1-0-1,The medication chart specifies 1-0-1 timing.,morning and night,True
+1-0-1,The prescription records one dose in the morning and another at night.,morning and night,True
+1-0-1,The documented dosing pattern is 1-0-1.,morning and night,True
